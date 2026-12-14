@@ -89,6 +89,24 @@ Everything profiled for Maastricht University is published on APIs.io rather tha
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Maastricht University Agentic Access](https://apis.io/agentic-access/maastricht/maastricht-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [OAIPMHResponse](https://apis.io/schemas/maastricht/maastricht-oaipmhresponse/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Maastricht Context](https://apis.io/jsonld/maastricht/maastricht-context/)
+
 #### Vocabulary (1)
 
 The provider's domain terms, defined.
@@ -99,45 +117,52 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Maastricht Adfs Openid Configuration Example](https://apis.io/examples/maastricht/maastricht-adfs-openid-configuration-example/)
+- [Maastricht University Adfs Openid Configuration Example](https://apis.io/examples/maastricht/maastricht-adfs-openid-configuration-example/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Maastricht University API Rules](https://apis.io/rules/maastricht/maastricht-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Maastricht Authentication](https://apis.io/security/maastricht/maastricht-authentication/)
-- [Maastricht Domain Security](https://apis.io/security/maastricht/maastricht-domain-security/)
-- [Maastricht Vulnerability Disclosure](https://apis.io/security/maastricht/maastricht-vulnerability-disclosure/)
+- [Maastricht University Authentication](https://apis.io/security/maastricht/maastricht-authentication/)
+- [Maastricht University Domain Security](https://apis.io/security/maastricht/maastricht-domain-security/)
+- [Maastricht University Vulnerability Disclosure](https://apis.io/security/maastricht/maastricht-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Maastricht Scopes](https://apis.io/scopes/maastricht/maastricht-scopes/)
+- [Maastricht University Scopes](https://apis.io/scopes/maastricht/maastricht-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Maastricht Plans Pricing](https://apis.io/plans/maastricht/maastricht-plans-pricing/)
+- [Maastricht University Plans Pricing](https://apis.io/plans/maastricht/maastricht-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Maastricht Rate Limits](https://apis.io/rate-limits/maastricht/maastricht-rate-limits/)
+- [Maastricht University Rate Limits](https://apis.io/rate-limits/maastricht/maastricht-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Maastricht Finops](https://apis.io/finops/maastricht/maastricht-finops/)
+- [Maastricht University Finops](https://apis.io/finops/maastricht/maastricht-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.maastrichtuniversity.nl/)
+- [Sign up](https://www.maastrichtuniversity.nl/studeren/studentenleven/coming-netherlands-abroad/registering-your-first-address-netherlands)
 - [Support](https://www.maastrichtuniversity.nl/contact)
 - [Blog](https://www.maastrichtuniversity.nl/news)
 - [Terms of service](https://www.maastrichtuniversity.nl/disclaimer)
@@ -146,18 +171,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 26.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 14.3 |
-| Contract governance | 13.6 |
-| Operational transparency | 7.9 |
+| Contract quality | 16.7 |
+| Contract governance | 27.3 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 26.3 |
+| Access clarity | 34.0 |
 
-**Agent readiness 18.6** — agent-aware
+**Agent readiness 23.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -168,7 +193,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -180,6 +205,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 40.2** — Education & Research
 
